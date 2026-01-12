@@ -36,7 +36,7 @@ const Sidebar = () => {
     useContext(UserContext);
 
   const isRajlaxmi = location.pathname.includes("/rajlaxmi");
-  const logoToShow = isRajlaxmi ? LogoRajlaxmi : Logo;
+  const logoToShow = LogoRajlaxmi;
 
   const toggleSidebar = () => {
     if (window.innerWidth <= 1024) {
@@ -96,82 +96,6 @@ const Sidebar = () => {
     { to: "/", icon: FiLogOut, label: "Logout" },
   ];
 
-  // const gauswarnLinks = [
-  //   { to: "/home", icon: FiHome, label: "Dashboard" },
-  //   {
-  //     to: "/order",
-  //     icon: GoListUnordered,
-  //     label: "Orders",
-  //     permission: "orders",
-  //   },
-  //   {
-  //     to: "/home-page-banner-change",
-  //     icon: PiFlagBannerFold,
-  //     label: "Home Banner",
-  //     permission: "orders",
-  //   },
-  //   {
-  //     to: "/reels-upload",
-  //     icon: MdSlowMotionVideo,
-  //     label: "Reels",
-  //     permission: "reel",
-  //   },
-  //   {
-  //     to: "/blog",
-  //     icon: LayoutPanelTop,
-  //     label: "Blogs",
-  //     permission: "blogs",
-  //   },
-  //   {
-  //     to: "/create-admin-user",
-  //     icon: FaUsers,
-
-  //     permission: "orders",
-  //     label: "Create Users",
-  //   },
-  //   {
-  //     to: "/productinfo",
-  //     icon: LiaTagSolid,
-
-  //     permission: "orders",
-  //     label: "Products",
-  //   },
-  //   {
-  //     to: "/customer",
-  //     icon: MdPeopleOutline,
-
-  //     permission: "orders",
-  //     label: "Customers",
-  //   },
-  //   {
-  //     to: "/inquiry",
-  //     icon: MdConnectWithoutContact,
-
-  //     permission: "orders",
-  //     label: "B2B Inquiry",
-  //   },
-  //   {
-  //     to: "/contact",
-  //     icon: BiPhone,
-
-  //     permission: "orders",
-  //     label: "Contact",
-  //   },
-  //   {
-  //     to: "/feedback",
-  //     icon: FaRegCommentDots,
-
-  //     permission: "orders",
-  //     label: "Feedback",
-  //   },
-  //   {
-  //     to: "/",
-  //     icon: FiLogOut,
-
-  //     permission: "orders",
-  //     label: "Logout",
-  //   },
-  // ];
   const gauswarnLinks = [
     { to: "/home", icon: FiHome, label: "Dashboard" },
 

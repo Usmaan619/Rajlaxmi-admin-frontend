@@ -69,7 +69,7 @@ const AuthRoutes = () => {
 
           <Route path="/reels-upload" element={<ReelUploader />} />
 
-          <Route path="/productinfo" element={<ProductInfo />} />
+          <Route path="/productinfo" element={<Product />} />
           <Route path="/customer" element={<Customer />} />
           <Route path="/customerinfo" element={<CustomerInfo />} />
           <Route path="/feedback" element={<Feedback />} />

@@ -22,7 +22,7 @@ const BannerManager = () => {
   const fetchBanners = useCallback(async () => {
     try {
       setLoading(true);
-      const res = await getData("home-banners");
+      const res = await getData("home-banners-rajlaxmi");
       if (res) {
         setBanners({
           banner1: res.banner1 || null,
@@ -66,7 +66,7 @@ const BannerManager = () => {
       formData.append("slots", slot);
       formData.append("banner", file);
 
-      const res = await postFormData("/home-banners-images", formData);
+      const res = await postFormData("/home-banners-images-rajlaxmi", formData);
 
       if (res?.data?.updated || res?.data?.newUrl) {
         toastSuccess(`Banner ${slot} updated successfully!`);
